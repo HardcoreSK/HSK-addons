@@ -3155,6 +3155,49 @@ Water freezes and turns to ice with different depths, if you use Soil Relocation
     <preview_image>About/Preview.png</preview_image>
   </repository>
   <repository>
+    <repo_id>1467762844</repo_id>
+    <owner>waterstark</owner>
+    <repo_name>rimworld-cursor-keeper</repo_name>
+    <mod_root_path/>
+    <name>Cursor Keeper (macOS)</name>
+    <description>Fixes the RimWorld cursor turning into the macOS arrow. macOS only.
+
+When the game runs fullscreen on a Mac, touching the top edge of the screen with the mouse can turn the game cursor into the regular macOS arrow. It stays that way until you switch to another app and back. If you scroll the map by moving the mouse to the screen edge, this happens all the time.
+
+This mod notices the swap and brings the game cursor back as soon as the mouse is back in the game. The performance cost is negligible.
+
+- Works with the vanilla cursor and with RimThemes cursors.
+- Does nothing on Windows and Linux.
+- Safe to add to or remove from an existing save.
+
+---
+
+Возвращает игровой курсор RimWorld, когда macOS подменяет его стрелкой. Только для macOS.
+
+Если играть на Mac в полноэкранном режиме, после касания мышью верхнего края экрана игровой курсор может смениться обычной стрелкой macOS. Стрелка остаётся до переключения на другое приложение и обратно. Если двигать карту, подводя мышь к краю экрана, это случается постоянно.
+
+Мод замечает подмену и возвращает игровой курсор, как только мышь снова оказывается в игре. На производительность почти не влияет.
+
+- Работает с обычным курсором и с курсорами RimThemes.
+- На Windows и Linux ничего не делает.
+- Можно добавить или убрать в уже начатой игре.
+
+Source code / Исходный код: https://github.com/waterstark/rimworld-cursor-keeper</description>
+    <package_id>waterstark.cursorkeeper</package_id>
+    <last_commit_time>2026-11-23T12:15:15+00:00</last_commit_time>
+    <supported_versions>
+      <version>1.6</version>
+    </supported_versions>
+    <mod_dependencies>
+      <dependency>
+        <package_id>brrainz.harmony</package_id>
+        <display_name>Harmony</display_name>
+        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
+      </dependency>
+    </mod_dependencies>
+    <preview_image>About/Preview.png</preview_image>
+  </repository>
+  <repository>
     <repo_id>406405970</repo_id>
     <owner>xenomacabre</owner>
     <repo_name>VilesMods</repo_name>
