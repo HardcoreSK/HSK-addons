@@ -115,10 +115,11 @@ Unofficial HardCore SK adaptation mod by ArpoMo6 with the addition of color gene
     <name>HSK Vehicles Bridge</name>
     <description>Vanilla Vehicles Expanded and vehicle addons in the Hardcore SK economy, adapted to the HSK balance progression: vehicle parts, recipes, a research branch, interchangeable weapon modules, HSK ammo for stock turrets, vehicle armor rescaled to HSK ammo (RimWorld 1.5, 1.6). The combat part (CE armor, damage, turrets through CE) is in Vehicles CE Overhaul: it is required and goes above this mod in the list. With VehicleRaid Framework (1.6) it adds a ready preset: which factions bring which vehicles, the same as our own vehicle raids, with HSK prices.</description>
     <package_id>blakil.hsk.vehiclesbridge</package_id>
-    <last_commit_time>2026-11-13T11:38:08+00:00</last_commit_time>
+    <last_commit_time>2026-12-01T01:22:03+00:00</last_commit_time>
     <supported_versions>
       <version>1.5</version>
       <version>1.6</version>
+      <version>1.7</version>
     </supported_versions>
     <mod_dependencies>
       <dependency>
@@ -150,7 +151,9 @@ Unofficial HardCore SK adaptation mod by ArpoMo6 with the addition of color gene
     <repo_name>HSK-Vehicles-Bridge</repo_name>
     <mod_root_path>Vehicles_CE_Overhaul</mod_root_path>
     <name>Vehicles CE Overhaul</name>
-    <description>Combat Extended for Vehicle Framework vehicles (RimWorld 1.5, 1.6).
+    <description>Combat Extended for Vehicle Framework vehicles (RimWorld 1.5, 1.6, 1.7).
+
+RimWorld 1.7: Vehicle Framework must be ABOVE Combat Extended in the mod list, otherwise Combat Extended's vehicle support does not load (the game shows a warning).
 
 - Armor: CE penetration (mm sharp / MPa blunt) against vehicle parts, cell by cell through the hull; armor plates wear down; hits from above for explosions over the vehicle. Vehicles without our data get armor by class automatically (armored car, carrier, light, medium and battle tank, aircraft).
 - Damage: parts, crew in their seats, exposed crew; a vehicle is knocked out by Vehicle Framework rules and destroyed once its systems are wrecked; crew inside are hurt by the blast.
@@ -161,10 +164,11 @@ Unofficial HardCore SK adaptation mod by ArpoMo6 with the addition of color gene
 
 Settings: Options → Mod settings → Vehicles CE Overhaul.</description>
     <package_id>blakil.vehiclesceoverhaul</package_id>
-    <last_commit_time>2026-11-27T04:19:24+00:00</last_commit_time>
+    <last_commit_time>2026-12-01T01:20:02+00:00</last_commit_time>
     <supported_versions>
       <version>1.5</version>
       <version>1.6</version>
+      <version>1.7</version>
     </supported_versions>
     <mod_dependencies>
       <dependency>
