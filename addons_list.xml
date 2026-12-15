@@ -468,32 +468,26 @@ Winston is a battle-hardened combat expert, and he believes that through combat,
     <repo_name>HSK-kebab-limits</repo_name>
     <mod_root_path/>
     <name>HSK kebab limits</name>
-    <description>Full support for the latest version of HSK 1.6 Alpha &amp; vanilla 1.5 / 1.6 / 1.7. Disabling this mod will not cause any problems to your save.
-  
-Provides advanced item limits controls in storages:
-  - How many items a storage may hold
-  - Different limits for one item or a category
-  - Cap the whole storage or by amount of stacks
-  - Built-in hauling optimization
-  - Display only allowed or forbidden items in the storage list
-  and other...
-  
-Полная поддержка последней версии HSK 1.6 Alpha &amp; vanilla 1.5 / 1.6 / 1.7. Отключение этого мода не вызовет проблем с вашим сохранением.
-  
-Предоставляет расширенные возможности управления предметами в складах:
-  - Сколько предметов может вместить склад
-  - Различные лимиты для предмета или категории
-  - Ограничение всего склада или по количеству стаков
-  - Встроенная оптимизация переноски
-  - Отображение только разрешенных или запрещенных предметов в списке хранилища
-  и другие...
+    <description>Mod is designed for RimWorld HSK 1.7 Alpha. Other versions are only partially supported.
+Disabling this mod will not cause problems to your save.
+
+- Setting limits of the number of items in storages
+- Setting modes of limits: limit for the entire storage, or a limit per stack, with the option to specify the number of stacks
+- Option to hide unwanted items and categories in storages
+- Optimization of item hauling in HSK
+
+Поддерживает HSK 1.7 Alpha. Другие версии поддерживаются лишь частично.
+Отключение этого мода не вызовет проблем с вашим сохранением.
+
+- Настройка лимитов на количество предметов в складах
+- Режимы настройки лимитов: лимит на весь склад, либо лимит на стак с выбором количества стаков
+- Возможность скрыть ненужные предметы и категории в складах
+- Оптимизация переноски предметов в HSK
   
 https://github.com/kebabebak/HSK-kebab-limits</description>
     <package_id>kebabebak.hsk.kebab.limits</package_id>
-    <last_commit_time>2026-11-10T14:10:07+00:00</last_commit_time>
+    <last_commit_time>2026-12-14T10:49:29+00:00</last_commit_time>
     <supported_versions>
-      <version>1.5</version>
-      <version>1.6</version>
       <version>1.7</version>
     </supported_versions>
     <mod_dependencies>
@@ -511,30 +505,28 @@ https://github.com/kebabebak/HSK-kebab-limits</description>
     <repo_name>HSK-kebab-tweaks</repo_name>
     <mod_root_path/>
     <name>HSK kebab tweaks</name>
-    <description>Full support for the latest version of HSK 1.6 Alpha &amp; vanilla 1.5 / 1.6 / 1.7. Disabling this mod will not cause any problems to your save.
+    <description>Mod is designed for RimWorld HSK 1.7 Alpha. Other versions are only partially supported.
+Disabling this mod will not cause problems to your save.
 
-A bundle of features/patches/fixes from kebabebak for RimWorld HSK:
-  - Each feature can be turned off in mod settings
-  - Mute leftover messages, letters, and alerts you do not want
-  - Fixes for common HSK crashes and broken jobs
-  - Idle colonists look for work less often, so the game stays smoother
-  and other...
-  
-Полная поддержка последней версии HSK 1.6 Alpha &amp; vanilla 1.5 / 1.6 / 1.7. Отключение этого мода не вызовет проблем с вашим сохранением.
-  
-Сборник функций/патчей/исправлений от kebabebak для RimWorld HSK:
-  - Каждую функцию можно отключить в настройках мода
-  - Отключение ненужных сообщений, писем и оповещений
-  - Исправлены распространенные сбои HSK и неработающие задания
-  - Колонисты в режиме ожидания реже ищут работу, что обеспечивает более плавную работу игры
-  и другие...
+- You can disable any feature, or all - essentially turning it into an empty mod
+- Not all features are enabled by default
+- Option to disable any unwanted RimWorld message and notification
+- Fixes for common HSK issues
+- Various useful features added at the request of HSK community members
+
+Поддерживает HSK 1.7 Alpha. Другие версии поддерживаются лишь частично.
+Отключение этого мода не вызовет проблем с вашим сохранением.
+
+- Все функции отключаемы, вплоть до превращения мода в пустышку
+- Не все функции включены по умолчанию
+- Возможность отключить любое ненужное сообщение и оповещение в RimWorld
+- Исправлены распространенные сбои HSK
+- Различные полезные функции по запросам членов сообщества HSK
   
 https://github.com/kebabebak/HSK-kebab-tweaks</description>
     <package_id>kebabebak.hsk.kebab.tweaks</package_id>
-    <last_commit_time>2026-12-06T04:03:44+00:00</last_commit_time>
+    <last_commit_time>2026-12-14T10:49:44+00:00</last_commit_time>
     <supported_versions>
-      <version>1.5</version>
-      <version>1.6</version>
       <version>1.7</version>
     </supported_versions>
     <mod_dependencies>
@@ -885,7 +877,7 @@ MEDIEVAL
 - Catapult: its stone balls got their own reinforced fragments instead of the shared ones, and they penetrate noticeably better.
 	</description>
     <package_id>linya.hskmorebalance.core</package_id>
-    <last_commit_time>2026-11-28T12:40:01+00:00</last_commit_time>
+    <last_commit_time>2026-12-14T08:56:22+00:00</last_commit_time>
     <supported_versions>
       <version>1.6</version>
       <version>1.7</version>
