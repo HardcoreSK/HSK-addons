@@ -416,10 +416,8 @@ Important: Due to Deep Storage and Architect Sense conflict, You have to disable
 Remake for HSK by Elldar
 		</description>
     <package_id>JangoDsoul.SimpleStorage</package_id>
-    <last_commit_time>2026-12-13T14:49:52+00:00</last_commit_time>
+    <last_commit_time>2026-12-15T15:38:43+00:00</last_commit_time>
     <supported_versions>
-      <version>1.2</version>
-      <version>1.3</version>
       <version>1.4</version>
       <version>1.5</version>
       <version>1.6</version>
