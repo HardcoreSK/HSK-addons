@@ -1196,11 +1196,12 @@ Ever looted a bunch of stuff and watched your colony wealth skyrocket? Always wa
         - Глупые шутки в описаниях
     </description>
     <package_id>hmc.pacas.evenmorecontent</package_id>
-    <last_commit_time>2026-10-27T11:42:15+00:00</last_commit_time>
+    <last_commit_time>2026-12-21T09:51:13+00:00</last_commit_time>
     <supported_versions>
       <version>1.4</version>
       <version>1.5</version>
       <version>1.6</version>
+      <version>1.7</version>
     </supported_versions>
     <mod_dependencies>
       <dependency>
