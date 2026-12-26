@@ -31,13 +31,11 @@ this mod do:
     <owner>ArpoMo6</owner>
     <repo_name>HMC-project</repo_name>
     <mod_root_path>HMC bizarre materials</mod_root_path>
-    <name>HMC bizarre materials</name>
-    <description>Version 0.21. Added few new materials and recipes.</description>
-    <package_id>arpomo6.hmc.bizmat</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-06-27T18:18:27+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.5</version>
-    </supported_versions>
+    <supported_versions/>
     <preview_image>HMC bizarre materials/About/preview.png</preview_image>
   </repository>
   <repository>
@@ -150,43 +148,11 @@ Unofficial HardCore SK adaptation mod by ArpoMo6 with the addition of color gene
     <owner>Blakil</owner>
     <repo_name>HSK-Vehicles-Bridge</repo_name>
     <mod_root_path>Vehicles_CE_Overhaul</mod_root_path>
-    <name>Vehicles CE Overhaul</name>
-    <description>Combat Extended for Vehicle Framework vehicles (RimWorld 1.5, 1.6, 1.7).
-
-RimWorld 1.7: Vehicle Framework must be ABOVE Combat Extended in the mod list, otherwise Combat Extended's vehicle support does not load (the game shows a warning).
-
-- Armor: CE penetration (mm sharp / MPa blunt) against vehicle parts, cell by cell through the hull; armor plates wear down; hits from above for explosions over the vehicle. Vehicles without our data get armor by class automatically (armored car, carrier, light, medium and battle tank, aircraft).
-- Damage: parts, crew in their seats, exposed crew; a vehicle is knocked out by Vehicle Framework rules and destroyed once its systems are wrecked; crew inside are hurt by the blast.
-- Turrets: fire through CE with its ammo, reload and ammo selection, CE aiming (gunner skill, range estimation, leading, cover, weather), a "no friendly fire" toggle, active protection systems on armored vehicles.
-- Vehicle raids (simple, optional): raiders bring combat vehicles by raid points; vehicles take firing positions, keep up with their infantry, shell walls in the way, fall back when badly damaged. The group flees after heavy losses, crews abandon vehicles that can no longer move or fire, and colonists can capture empty enemy vehicles. Who brings which vehicles: Mod settings → Vehicles and factions in raids. Without a modpack preset nobody does at first; the button "All factions by tech level" gives every raiding faction vehicles of its tech level and below. For advanced vehicle raids use VehicleRaid Framework (or VVE Raid): with either of them our raids switch off by themselves.
-- Run-over damage by speed and mass, an info card with turret stats, the architect vehicle tab grouped by addon, Vehicle Framework fixes.
-- Addon data (loaded only when the addon is active): Vanilla Vehicles Expanded, Tier 3, Tier 3.9, XCOM Skyranger, Spacer Vehicles, Alpha Vehicles (Age of Sail, Neolithic), Astartes vehicles, GrimWorld.
-
-Settings: Options → Mod settings → Vehicles CE Overhaul.</description>
-    <package_id>blakil.vehiclesceoverhaul</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-12-01T01:20:02+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.5</version>
-      <version>1.6</version>
-      <version>1.7</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>SmashPhil.VehicleFramework</package_id>
-        <display_name>Vehicle Framework</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/3014915404</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>CETeam.CombatExtended</package_id>
-        <display_name>Combat Extended</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2890901044</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>Vehicles_CE_Overhaul/About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -194,20 +160,11 @@ Settings: Options → Mod settings → Vehicles CE Overhaul.</description>
     <owner>Duncanois</owner>
     <repo_name>HSK-More-injuries-Continued</repo_name>
     <mod_root_path/>
-    <name>More Injuries (Continued)</name>
-    <description>The More Injuries mod aims to increase the simulation depth of RimWorld's medical system by adding a variety of new injuries, medical conditions, and treatment options, as well as simulating body part damage in more detail. Its goal is to make the medical system more challenging and interesting in some aspects, while also making it more realistic and immersive. A detailed mod settings menu is provided to allow players to customize many aspects of the mod to their liking.</description>
-    <package_id>Th3Fr3d.ExtendedInjuries</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-07-13T09:46:06+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -215,23 +172,11 @@ Settings: Options → Mod settings → Vehicles CE Overhaul.</description>
     <owner>Elldar112</owner>
     <repo_name>Craftable-Mech-Serum</repo_name>
     <mod_root_path/>
-    <name>Craftable Serum HSK</name>
-    <description>Adds expensive recipes to craft ressurector and healer mech in lategame.</description>
-    <package_id>Elldar.CraftableSerum</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-10-15T12:26:57+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.3</version>
-      <version>1.4</version>
-      <version>1.5</version>
-      <version>1.6</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>skyarkhangel.HSK</package_id>
-        <display_name>Core SK</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>About/preview.png</preview_image>
   </repository>
   <repository>
@@ -263,16 +208,11 @@ Settings: Options → Mod settings → Vehicles CE Overhaul.</description>
     <owner>Elldar112</owner>
     <repo_name>Eccentric-Tech-Series-HSK</repo_name>
     <mod_root_path>Eccentric Tech - Core SK</mod_root_path>
-    <name>Eccentric Tech - Core HSK</name>
-    <description>Core mod for Eccentric Tech. Adds research, buildings, and materials required to produce advanced weapons, apparel, and gear.  HSK Conversion by Elldar.</description>
-    <package_id>Aelanna.EccentricTech.Core</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-10-13T12:34:38+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.3</version>
-      <version>1.4</version>
-      <version>1.5</version>
-      <version>1.6</version>
-    </supported_versions>
+    <supported_versions/>
     <preview_image>Eccentric Tech - Core SK/About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -360,40 +300,11 @@ Some of the mods I've patched didn't had their version tag updated, but they sti
     <owner>Elldar112</owner>
     <repo_name>Oni-of-the-Rim-SK</repo_name>
     <mod_root_path/>
-    <name>Oni of the Rim: Lite</name>
-    <description>The mysterious horned and feathered humanoid found on some rim worlds, Oni are often sought out by Glitterworlds for their beauty as a sort of exotic pet. Worse still some are kept as livestock for their feathers, pelts and horns, all having practical and decorative uses. Oni live in temperate areas and rarely employ clothing due to the uncomfortable sensation on their feathered bodies. Due to this, they are highly vulnerable to being set on fire.
-
-In comparison of base human stats, Oni are more attuned with nature and are more physically suited to a wider set of environments, and do not care about being nude or sleeping on the floor. They are more adaptable in unarmed combat, using their razor sharp nails to claw away at their target, and able to use their horn for impaling. All natural attacks can cause bleeding. In social fights, their damage is restrained so they don't cut off a limb or cause excessive hemorrhaging.
-With them being more focused on the physical and nature side, they have little trouble with grasping the scientific concepts and and precisions of construction and crafting. When building or fixing machinery, they can seemingly be a little bit clumsy, more likely to make small critical mistakes leading to failure.
-At least with crafting, they simply take little bit longer to not make such mistakes, although they have completely no issues with tailoring or artistic work.
-
-They got a tiny bit more difficulties in making safe meals, due to them perceiving food and ingredients a little different to us humans. They are more than happy casually eat things raw, including insect meat.
-
-This version of the mod does not have most of the Oni related items or tech, except for the horn related body parts and some Oni dust: Blessings.
-
-Requires Alien Framework V2.0 by Erdelf  https://steamcommunity.com/workshop/filedetails/?id=839005762
-
-Contributors:
-Ameiro - Original artist, concept and author of the animal mod "oni".
-MoriShep - Original author to convert the animal mod into a alien race mod.
-Lucky - Joined the team to work on the textures for a period of time.</description>
-    <package_id>morishep.tarojun.onioftherimlite</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2025-02-26T12:42:47+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.0</version>
-      <version>1.1</version>
-      <version>1.2</version>
-      <version>1.3</version>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>erdelf.HumanoidAlienRaces</package_id>
-        <display_name>Humanoid Alien Races</display_name>
-        <steam_workshop_url>https://steamcommunity.com/sharedfiles/filedetails/?id=839005762</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -465,36 +376,11 @@ Winston is a battle-hardened combat expert, and he believes that through combat,
     <owner>kebabebak</owner>
     <repo_name>HSK-kebab-limits</repo_name>
     <mod_root_path/>
-    <name>HSK kebab limits</name>
-    <description>Mod is designed for RimWorld HSK 1.7 Alpha. Other versions are only partially supported.
-Disabling this mod will not cause problems to your save.
-
-- Setting limits of the number of items in storages
-- Setting modes of limits: limit for the entire storage, or a limit per stack, with the option to specify the number of stacks
-- Option to hide unwanted items and categories in storages
-- Optimization of item hauling in HSK
-
-Поддерживает HSK 1.7 Alpha. Другие версии поддерживаются лишь частично.
-Отключение этого мода не вызовет проблем с вашим сохранением.
-
-- Настройка лимитов на количество предметов в складах
-- Режимы настройки лимитов: лимит на весь склад, либо лимит на стак с выбором количества стаков
-- Возможность скрыть ненужные предметы и категории в складах
-- Оптимизация переноски предметов в HSK
-  
-https://github.com/kebabebak/HSK-kebab-limits</description>
-    <package_id>kebabebak.hsk.kebab.limits</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-12-14T10:49:29+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.7</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -904,63 +790,11 @@ MEDIEVAL
     <owner>linyaDev</owner>
     <repo_name>HSKMoreBalanceQuests</repo_name>
     <mod_root_path/>
-    <name>HSK More Balance: Quests and Events</name>
-    <description>
-[English]
-Quest and incident tuning for the Hardcore SK modlist. Both modules can be switched off separately in the mod settings.
-
-Quests:
-- Quests with mechanoids, turrets, condition causers and ancient complexes are not offered below the Industrial tech level (as calculated by Ignorance Is Bliss).
-- Quest factions (raid enemies, site owners, peace talks, shuttle crash attackers) must fit the Ignorance Is Bliss tech range.
-- Site guards and monument punishments never use mechanoids, turrets or condition causers below Industrial.
-- Weapons in quest item rewards are limited to at most one tech level above the player.
-- Lodger count by tech level: Neolithic 1-2, Medieval 2-4, Industrial 4-6. Refugees and beggars are limited by colony size.
-- No duplicate guest or monument quests while one is already running.
-- Fewer wastepacks in the pollution dump quest, scaled by colony tech level.
-
-Incidents:
-- Incidents listed in the settings def are not fired below a minimum player tech level: endless night, ice age, mechanoid terraformer, defoliator and psychic emanator ship crashes.
-- Creepjoiner variants (Anomaly) obey the same kind of gate: the lone genius does not show up below the Industrial level, other variants come instead.
-- Raid Extension surprise events (hostile caravan, lost raider, logging, poaching) pick factions inside the Ignorance Is Bliss tech range, including the case where the faction was set in advance.
-- Hospitality guests: a faction above the player's tech level does not visit, and one far below it does not either. Invitations from the comms console are not limited.
-- The Core_SK enemy ship landing and portal raid pick their faction inside the Ignorance Is Bliss tech range; with no faction in range the event does not fire.
-
-Adds only its own settings defs (Defs/Misc/BalanceSettings.xml and Defs/Misc/EventSettings.xml, all thresholds are editable there; the mod settings window only switches the two modules on and off): safe to add to or remove from an existing save.
-
-[Russian]
-Настройка квестов и событий для сборки Hardcore SK. Оба модуля отключаются по отдельности в настройках мода.
-
-Квесты:
-- Квесты с механоидами, турелями, генераторами условий и древними комплексами не выдаются ниже индустриального техуровня (по расчёту Ignorance Is Bliss).
-- Фракции в квестах (враги рейдов, владельцы площадок, переговоры, нападающие в квесте с шаттлом) должны проходить диапазон техуровня Ignorance Is Bliss.
-- В охране площадок и наказании за разрушение монумента ниже индустриального уровня не бывает механоидов, турелей и генераторов условий.
-- Оружие в предметных наградах — не более чем на один техуровень выше игрока.
-- Число постояльцев по техуровню: неолит 1-2, средневековье 2-4, индустриальный 4-6. Беженцы и попрошайки ограничены размером колонии.
-- Повторные квесты на гостей и монумент не выдаются, пока идёт предыдущий.
-- Меньше мешков отходов в квесте на свалку, с учётом техуровня колонии.
-
-События:
-- События из списка настроек не запускаются ниже заданного техуровня игрока: бесконечная ночь, ледниковый период, терраформер механоидов, падение кораблей-дефолиатора и психоизлучателя.
-- Варианты жуткого присоединившегося (Anomaly) гейтятся так же: одинокий гений не приходит ниже индустриального уровня, вместо него выбираются другие варианты.
-- Внезапные события Raid Extension (враждебный караван, заблудившийся рейдер, лесозаготовка, браконьеры) выбирают фракции внутри диапазона техуровня Ignorance Is Bliss, в том числе когда фракция задана заранее.
-- Гости Hospitality: фракция выше техуровня игрока не приходит, сильно ниже — тоже. Приглашение через консоль связи не ограничивается.
-- Вражеский десант и портальный рейд из Core_SK выбирают фракцию внутри диапазона техуровня Ignorance Is Bliss; если в диапазоне никого нет, событие не запускается.
-
-Из своих дефов только файлы настроек (Defs/Misc/BalanceSettings.xml и Defs/Misc/EventSettings.xml, все пороги правятся там; в окне настроек мода только две галки на модули): мод можно безопасно ставить в текущее сохранение и убирать из него.
-	</description>
-    <package_id>linya.hskmorebalance.quests</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-10-30T14:29:29+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.6</version>
-      <version>1.7</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>N/A</preview_image>
   </repository>
   <repository>
@@ -1005,44 +839,11 @@ Everything can be switched on and off in the mod settings.
     <owner>linyaDev</owner>
     <repo_name>HSKWealthDelta</repo_name>
     <mod_root_path/>
-    <name>HSK Wealth Delta</name>
-    <description>
-[English]
-Colony wealth diary. Advanced colony wealth tracking mod.
-
-Ever looted a bunch of stuff and watched your colony wealth skyrocket? Always wanted to know exactly what junk you picked up — now you can.
-
-- Track wealth changes per day, quadrum, or year
-- 2 modes: view changes over the last N days, or between specific days
-- See which items, buildings, and pawns were added or removed
-- Categorized view, sortable columns, collapsible groups
-- Draggable wealth widget overlay
-
-[Russian]
-Ежедневник стоимости колонии. Прокачанный мод для подсчёта стоимости колонии.
-
-У вас же бывает такое, что вы чего-то налутали вчера и стоимость колонии выросла на огромное число? Всегда хотелось посмотреть какого мусора насобирал — теперь можно.
-
-- Отслеживание изменений богатства за день, квартал или год
-- 2 режима: за N дней или между определёнными днями
-- Показывает какие предметы, здания и пешки появились или исчезли
-- Категории, сортировка, сворачиваемые группы
-- Перемещаемый виджет богатства
-	</description>
-    <package_id>linya.hskwealthdelta</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-10-30T17:58:02+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.5</version>
-      <version>1.6</version>
-      <version>1.7</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>N/A</preview_image>
   </repository>
   <repository>
@@ -1050,39 +851,11 @@ Ever looted a bunch of stuff and watched your colony wealth skyrocket? Always wa
     <owner>masakitenchi</owner>
     <repo_name>Masakis-HSK-Patch</repo_name>
     <mod_root_path/>
-    <name>Masakis HSK Patch</name>
-    <description>My own patch collection.
-		Main Features:
-		- SOS2 support (1.6)
-		- Vanilla Nutrient Paste Expanded Support (feat. @Matt-MentTao)
-		- Repeatable Research
-		QoL Features:
-		- Auto forbid rotted meat &amp; rotten mush outside home area;
-		- Set threshold for Deep Drill resources;
-		- Select sand or rubble as Deep Drill resources after research;
-		- Remove monument quest completely;
-		- ... and more!
-		Cross-mod Features:
-		- Seed please: show skill &amp; tech requirement on seed info tab;
-	</description>
-    <package_id>regex.SKP</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-09-29T22:36:50+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.5</version>
-      <version>1.6</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>skyarkhangel.HSK</package_id>
-        <display_name>Core_SK</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>N/A</preview_image>
   </repository>
   <repository>
@@ -1090,29 +863,11 @@ Ever looted a bunch of stuff and watched your colony wealth skyrocket? Always wa
     <owner>pacas</owner>
     <repo_name>HMC-Nobility-Expanded</repo_name>
     <mod_root_path>HMC Nobility Expanded</mod_root_path>
-    <name>HMC Nobility Expanded</name>
-    <description>Full rework of the empire system. New titles, new privileges, new mechanics and surely better Empire path to the endgame!
-    Last 1.3 version - https://github.com/pacas/HMC-Nobility-Expanded/releases/tag/v0.15
-    </description>
-    <package_id>pacas.nobility.expanded</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-11-05T09:52:58+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.4</version>
-      <version>1.5</version>
-      <version>1.6</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>Imranfish.XMLExtensions</package_id>
-        <display_name>XML Extensions</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2574315206</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>HMC Nobility Expanded/About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -1120,35 +875,11 @@ Ever looted a bunch of stuff and watched your colony wealth skyrocket? Always wa
     <owner>pacas</owner>
     <repo_name>HSK-SAR-Patch</repo_name>
     <mod_root_path/>
-    <name>HSK-SAR Uncensored Patch</name>
-    <description>HSK patches for SAR Zero. Do not use with SAR Alien Textures.</description>
-    <package_id>OTYOTY.SizedApparel.hsk</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2025-04-22T14:43:36+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>otyoty.sizedapparel</package_id>
-        <display_name>Sized Apparel for RJW (SAR version)</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>rim.job.world</package_id>
-        <display_name>RimJobWorld</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>asmr.rjw.racesupport</package_id>
-        <display_name>RJW Race Support</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>Imranfish.XMLExtensions</package_id>
-        <display_name>XML Extensions</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2574315206</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -1296,27 +1027,11 @@ Ever looted a bunch of stuff and watched your colony wealth skyrocket? Always wa
     <owner>pacas</owner>
     <repo_name>Pacas-HSK-Patches</repo_name>
     <mod_root_path>Alpha Biomes/Alpha Biomes</mod_root_path>
-    <name>Alpha Biomes</name>
-    <description>Adds multiple unique new biomes to Rimworld. Last full mod check: 10.09.2024</description>
-    <package_id>sarg.alphabiomes</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2025-02-13T16:07:35+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.3</version>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>OskarPotocki.VanillaFactionsExpanded.Core</package_id>
-        <display_name>Vanilla Expanded Framework</display_name>
-        <steam_workshop_url>https://steamcommunity.com/workshop/filedetails/?id=2023507013</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>Alpha Biomes/Alpha Biomes/About/preview.png</preview_image>
   </repository>
   <repository>
@@ -1473,26 +1188,11 @@ Happy colonizing!
     <owner>pacas</owner>
     <repo_name>Pacas-HSK-Patches</repo_name>
     <mod_root_path>Edge of Descension Monoblades/Edge of Descension - Monoblades</mod_root_path>
-    <name>Edge of Descension - Monoblades</name>
-    <description>Descent into madness, crave violence and avenge yourself from your past mistakes.
-
-Slice opponents into bits of minced flesh with the monoblades provided in this mod.
-Superior than the monoswords in every aspects except damage, these blades are sharp with high penetration and slice fast, resulting in a lethal combination when used by a competent wielder.
-</description>
-    <package_id>Rabbit.EdgeOfDescension</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2024-09-10T00:52:56+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.3</version>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>Edge of Descension Monoblades/Edge of Descension - Monoblades/About/preview.png</preview_image>
   </repository>
   <repository>
@@ -1534,22 +1234,11 @@ Not feeling like being assimilated? Okay, how about becoming one of our honorary
     <owner>pacas</owner>
     <repo_name>Pacas-HSK-Patches</repo_name>
     <mod_root_path>Fireflies/Fireflies SK</mod_root_path>
-    <name>Fireflies</name>
-    <description>A simple, yet... heart warming, mod that adds fireflies to the Rim.</description>
-    <package_id>Scurvyez.Fireflies</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2024-09-14T18:27:03+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.3</version>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>OskarPotocki.VanillaFactionsExpanded.Core</package_id>
-        <display_name>Vanilla Expanded Framework</display_name>
-        <steam_workshop_url>https://steamcommunity.com/sharedfiles/filedetails/?id=1854607105</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>Fireflies/Fireflies SK/About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -1578,35 +1267,11 @@ Not feeling like being assimilated? Okay, how about becoming one of our honorary
     <owner>pacas</owner>
     <repo_name>Pacas-HSK-Patches</repo_name>
     <mod_root_path>Frontline Bunkers/Frontline - Bunkers</mod_root_path>
-    <name>Frontline - Bunkers</name>
-    <description>
-This mod provides an additional way to fortify your Frontline with new bunker structures:
-General:
-- You need to do research in order to get these structures.
-- The bunkerroof is not a real roof as of terms of game mechanics, you still will have to build a room like in vanilla 
-
-Structures:
-Bunker wall:
-Slope walls are the foundation of your bunker. Needs A LOT of resources to build but can withstand even the hardest bombardement. Bombs harm it more than ordinary bullets. Takes a lot of time to be set up.
-
-Bunker embrasure:
-Waist high walls grant your pawns a spot to use their own arms in combat and also provides some cover (70%) . Also in contrast to the ordinary sanbags, enemys can't climp over these structures. Bombs harm it more than ordinary bullets. Takes a lot of time to be set up.
-
-Bunker door:
-A heavy door granting passage inside the bunker. It can only be opened manually. Holds of fire for a long time, but costs a lot of resources. Bombs harm it more than ordinary bullets. Takes a lot of time to be set up.
-
-Bunkerroof:
-A semi transparent roofing. Comes in the sizes 5x5 and 3x3. [i][notification: More sizes MIGHT come on demand, maybe start a discussion here.][/i]  Does not hold a roof by itself, it needs surroundings. Takes a lot of time to be set up.
-
-Feel free to leave a comment and please report back any occuring bugs. And finally: Have Fun.
-    </description>
-    <package_id>Mlie.FrontlineBunkers.SK</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2024-09-10T00:52:56+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.3</version>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
+    <supported_versions/>
     <preview_image>Frontline Bunkers/Frontline - Bunkers/About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -1614,36 +1279,11 @@ Feel free to leave a comment and please report back any occuring bugs. And final
     <owner>pacas</owner>
     <repo_name>Pacas-HSK-Patches</repo_name>
     <mod_root_path>Gloomy Decor Pack/Gloomy Decor Pack</mod_root_path>
-    <name>Gloomy Decor Pack</name>
-    <description>
-        Gloomy Furniture
-            and
-        Gloomy Deco
-            and
-        Gloomy Deco PCP
-            with
-        LWM DS for Gloomy Furniture and Deco
-
-        FOR HSK!!!
-    </description>
-    <package_id>Gloomy.DecorPack.SK</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2022-12-20T11:07:11+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.2</version>
-      <version>1.3</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>TheLoneTec.TSAP</package_id>
-        <display_name>Tec's Assorted Patched</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>Gloomy Decor Pack/Gloomy Decor Pack/About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -1690,65 +1330,11 @@ Feel free to leave a comment and please report back any occuring bugs. And final
     <owner>pacas</owner>
     <repo_name>Pacas-HSK-Patches</repo_name>
     <mod_root_path>Megafauna/Megafauna SK</mod_root_path>
-    <name>Megafauna</name>
-    <description>Description
-Thanks to the wonders of today's technology, the small group of scientists that was previously known for bringing the Megatherium-
-Uh, I mean, the Megasloth back to life, was able to make the Megafauna Project a reality! 
-This time around, they were able to recreate 38 different species of animals that used to inhabit planet Earth thousands to millions years ago. 
-...Was that a wise move? Who cares! Now we all can feast our eyes on those glorious beasts as they will slowly inevitably turn all the ecosystems we know upside-down!
-
-Features
-38 new species of animals, all able to spawn naturally in different biomes:
-- Arthropleura,
-- Doedicurus,
-- Daeodon,
-- Gigantopithecus,
-- Paraceratherium,
-- Titanis,
-- Titanoboa,
-- Woolly Mammoth,
-- Elasmotherium,
-- Smilodon,
-- Chalicotherium,
-- Megaloceros,
-- Procoptodon,
-- Megalania,
-- Gomphotaria,
-- Diprotodon,
-- Short-faced Bear,
-- Dinocrocuta,
-- Sivatherium,
-- Andrewsarchus,
-- Dinornis,
-- Macrauchenia,
-- Quinkana,
-- Deinotherium,
-- Aurochs,
-- Megalochelys,
-- Palaeeudyptes,
-- Josephoartigasia,
-- Gigantophis,
-- Meganeura,
-- Zygolophodon,
-- Platybelodon,
-- Purussaurus,
-- Uintatherium,
-- Pulmonoscorpius,
-- Dinopithecus,
-- Castoroides,
-- Enhydriodon.
-
-These animals are quite rare, and should be a good challenge to either tame or slay. 
-A lot of them can also be used as pack animals for a caravan (with paraceratherium being your new best caravan buddy!).
-Wooly mammoth, elasmotherium, and josephoartigasia are shearable, and arthropleura, titanis, titanoboa, megalania, dinornis, quinkana, megalochelys, palaeeudyptes, gigantophis, meganeura, and purussaurus do lay eggs. Sivatherium, macrauchenia, aurochs cows, and uintatherium are milkable - sivatherium's milk is very nutritious and quite valuable!
-</description>
-    <package_id>Spino.Megafauna</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2025-06-13T13:19:47+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.3</version>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
+    <supported_versions/>
     <preview_image>Megafauna/Megafauna SK/About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -1756,13 +1342,11 @@ Wooly mammoth, elasmotherium, and josephoartigasia are shearable, and arthropleu
     <owner>pacas</owner>
     <repo_name>Pacas-HSK-Patches</repo_name>
     <mod_root_path>Nerve and Sleep Gas Shells/Nerve and Sleep Gas Shells SK</mod_root_path>
-    <name>Nerve and Gas Shells</name>
-    <description>This mod adds two mortar shells. The nerve gas shell that slowly kills any pawns near the gas cloud, and the sleep gas shell, that reduces the pawns consciousness up to downing them.</description>
-    <package_id>BIGWIK.NerveGasShells.sk</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2022-10-01T20:31:14+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.3</version>
-    </supported_versions>
+    <supported_versions/>
     <preview_image>Nerve and Sleep Gas Shells/Nerve and Sleep Gas Shells SK/About/preview.png</preview_image>
   </repository>
   <repository>
@@ -1770,55 +1354,11 @@ Wooly mammoth, elasmotherium, and josephoartigasia are shearable, and arthropleu
     <owner>pacas</owner>
     <repo_name>Pacas-HSK-Patches</repo_name>
     <mod_root_path>Paniel the Automata/Paniel the Automata</mod_root_path>
-    <name>Paniel the Automata</name>
-    <description>
-Paniel the Automata
-
-Humanoid alien race mod
-
-[Created by]
-
-Demi : planning, management, xml, etc.
-gguake : assemblies
-어리연 : pawn textures, apparel textures
-Nemonian : building textures, weapon textures, item textures
-Latki : thumbnail illustration
-
-[Special Thanks]
-
-erdelf : make Humanoid Alien Races 2.0 mod.
-goudaquiche : make MoHAR framework.
-Roo : helped a lot in making this mod.
-NukaFrog : provides useful assemblies.
-SutSutMan : provides useful assembly.
-ChJees : this mod inspired by Androids mod.
-Madeline, Gloomylynx, Farmradish, horsefry, Space_Engineer, SR0752, 며루치, 곤약쟁이(sinnamon).
-
-and Rimworld Korea Discord members.
-	</description>
-    <package_id>AhnDemi.PanieltheAutomata.sk</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2024-02-14T10:39:06+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.3</version>
-      <version>1.4</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>erdelf.HumanoidAlienRaces</package_id>
-        <display_name>Humanoid Alien Races 2.0</display_name>
-        <steam_workshop_url>https://steamcommunity.com/sharedfiles/filedetails/?id=839005762</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>goudaquiche.MoharFramework</package_id>
-        <display_name>MoHAR framework</display_name>
-        <steam_workshop_url>https://steamcommunity.com/sharedfiles/filedetails/?id=2057001924</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>Paniel the Automata/Paniel the Automata/About/preview.png</preview_image>
   </repository>
   <repository>
@@ -1826,20 +1366,11 @@ and Rimworld Korea Discord members.
     <owner>pacas</owner>
     <repo_name>Pacas-HSK-Patches</repo_name>
     <mod_root_path>Parallel Power Grid</mod_root_path>
-    <name>Parallel Power Grid</name>
-    <description>Adds a parallel power conduit system that uses a multilayered grid. Originally created by Supes, adapted by ABAHrAPD. Original mod  https://steamcommunity.com/sharedfiles/filedetails/?id=1277677885</description>
-    <package_id>SupesABAHrAPD.ParallelPowerGrid</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-05-05T11:23:44+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>Parallel Power Grid/About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -2100,21 +1631,11 @@ Conflicts
     <owner>pacas</owner>
     <repo_name>Pacas-HSK-Patches</repo_name>
     <mod_root_path>Tesla Coil/Tesla Coil</mod_root_path>
-    <name>Tesla Coil</name>
-    <description>
-Special turret for your special prison :^)
-
-Based on BoeDankless mod
-https://steamcommunity.com/sharedfiles/filedetails/?id=2086426386
-and Mlie update
-https://steamcommunity.com/sharedfiles/filedetails/?id=2590690665
-</description>
-    <package_id>pacas.teslacoil</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2022-08-21T14:42:29+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.2</version>
-      <version>1.3</version>
-    </supported_versions>
+    <supported_versions/>
     <preview_image>Tesla Coil/Tesla Coil/About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -2122,14 +1643,11 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2590690665
     <owner>pacas</owner>
     <repo_name>Pacas-HSK-Patches</repo_name>
     <mod_root_path>Utility Columns/Utility Columns SK</mod_root_path>
-    <name>Utility Columns SK</name>
-    <description>Adds several types of utility column. All columns hold up the roof, beware of possible roof collapse when moving.</description>
-    <package_id>nephlite.orbitaltradecolumn</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2024-11-10T01:51:19+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
+    <supported_versions/>
     <preview_image>Utility Columns/Utility Columns SK/About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -2137,23 +1655,11 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2590690665
     <owner>pacas</owner>
     <repo_name>Pacas-Patches-Compilation</repo_name>
     <mod_root_path>Pacas Patches Compilation</mod_root_path>
-    <name>Pacas Patches Compilation</name>
-    <description>Patched mods list: https://www.pacas.dev/mods/patches.php
-		Patches. Changes. Because posting an entire mod for the couple of fixes kinda sucks.
-	</description>
-    <package_id>pacas.patchescompilation.v1</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-04-26T22:11:37+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>Imranfish.XMLExtensions</package_id>
-        <display_name>XML Extensions</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2574315206</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>Pacas Patches Compilation/About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -2161,25 +1667,11 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2590690665
     <owner>pacas</owner>
     <repo_name>Pacas-Patches-Compilation</repo_name>
     <mod_root_path>Pacas Patches Compilation/Mods/Races_Xenotypes/Skavens</mod_root_path>
-    <name>Warhammer Skavens - HSK Patch</name>
-    <description>The ratkins of the under-empire comes to Rimworld. The vile and diabolical skaven will stage attacks against your colony with slave rats, clan rats, engineer and seers. Wielding weapons like slingshots, crossbows, various melee weapons up to simple machine guns and poison weapons. Trade with the more "friendly" skaven trader clans that offers access to various traders.</description>
-    <package_id>pacas.skaven.hsk</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2024-01-04T19:29:13+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.4</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>Imranfish.XMLExtensions</package_id>
-        <display_name>XML Extensions</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2574315206</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>Torann.ARimworldOfMagic</package_id>
-        <display_name>A RimWorld of Magic</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2958124086</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>Pacas Patches Compilation/Mods/Races_Xenotypes/Skavens/About/preview.png</preview_image>
   </repository>
   <repository>
@@ -2219,15 +1711,11 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2590690665
     <owner>pacas</owner>
     <repo_name>RW-HSK-Upscaled-Textures</repo_name>
     <mod_root_path>Pacas Upscaled Textures Lite</mod_root_path>
-    <name>Pacas Upscaled Textures</name>
-    <description>Upscale for everyone!</description>
-    <package_id>pacas.textures.upscale.v2</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2025-11-25T17:14:25+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.3</version>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
+    <supported_versions/>
     <preview_image>Pacas Upscaled Textures Lite/About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -2260,22 +1748,11 @@ Allows you to set priority apparel stats for pawns: they will automatically prio
     <owner>Relvl</owner>
     <repo_name>Rimworld-DigitalStorageUnit</repo_name>
     <mod_root_path/>
-    <name>Digital Storage Unit</name>
-    <description>This mod adds a special storage that can contain a large number of items, as well as ports and access points "connected" to the storage through which pawns can place and pick up items. This storage consumes energy for each stored stack of items. In the lack of energy, items can still be removed, but it will not be possible to place new ones.\n\nThe mod is based on Project Ramfactory Revived, but most of the code concerning the DSU has been redesigned.\nBut in any case, let's say a huge thank you to those guys for their hard work and amazing mod!</description>
-    <package_id>Relvl.DigitalStorageUnit</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-10-15T16:47:11+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.4</version>
-      <version>1.5</version>
-      <version>1.6</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -2305,98 +1782,11 @@ Allows you to sort the found apparel by a more accurate list of comparisons.
     <owner>TabbyMackerel</owner>
     <repo_name>RatkinRaceHSK-Expended</repo_name>
     <mod_root_path/>
-    <name>Ratkin Expended HSK</name>
-    <description>
-KOR: 랫킨 종족 확장모드. 히드코어 SK 모드팩 전용. Vanilla Factions Expanded 모드 필수!
-
-{추가되는 확장 콘텐츠들 목록}
-- 세력: 반란군 세력을 추가합니다. 왕정 체제를 뒤엎고 평등하고 시민 중심의 사회를 세우려는 신체제 세력인 혁명군 세력과 함께 같은 목적을 가지고 있었지만 지금은 변질되면서 부패한 비윤리적인 군벌 세력이 추가됩니다.
-	
-{시나리오}
-1. 랫킨 왕국의 신분제로 인한 모순적인 전근대적인 사회에 환멸을 느낀 랫킨들이 반란의 가담한 시나리오가 추가됩니다. 랫킨 왕국 세력과의 관계가 영구적인 적대로 시작합니다.
-2. 랫킨 왕국에 대한 특수작전 임무가 하달되면서, 8명의 중무장한 랫킨 특수부대들이 왕정에 대한 사보타주를 하려는 시나리오가 추가됩니다. 무장 상태와 장비가 좋은 상태로 시작하면서, 시작 시 받는 물품과 완료된 무기 연구가 많이 해금된 채 시작해서 난이도가 쉽습니다.
-3. 랫킨 왕국과 공화국군(혁명군), 그리고 군벌 세력의 전투로 인하여 삶의 터전이 붕괴되면서 난민이 되어버린 랫킨들의 시점으로 시작하는 전쟁 상황 속 현실의 민간인처럼 시작하는 시나리오입니다. 높은 확률로 부정적 특성이 달린 채로 시작하며, 영양실조가 심한 상태로 시작될 수 있습니다.
-
-+ 일부 랫킨들은 잃을 것이 없어서 도적이 되어버렸으며, 랫킨 병사들 일부가 탈영하면서 해적질에 가담했다는 설정으로, 우주 해적 세력의 습격에서 등장할 수 있습니다.
-+ 랫킨 반란군 시나리오는 시작부터 랫킨 왕국과 영구적인 적대 상태로 시작합니다.(그래서 Vanilla Factions Expanded 모드가 필요한 이유입니다.) 난민 시나리오는 HSK more contents 모드가 있으면 추가적인 물품이 지급됩니다.
-
-{추가 예정}
-- 반란군(혁명군) 세력의 고도로 훈련된 "공수부대" 병과와 함께 최강 특수병종 "저거넛" 부대를 낙하기 습격으로 패치할 예정입니다.
-- 내전의 혼란을 피해서 도망치면서 새로운 터전을 민들고, 더 이상 내전에 휘말리는 것을 원하지 않으면서 평화롭게 살고 싶어하는 난민 출신 랫킨들의 연합체계인 "난민 연맹"을 추가할 예정입니다. 여러가지 상인 유형(유형별 원자재류, 식품, 유제품, 보존식품, 스캐빈저 등)이 개성넘치게 등장하도록 할 예정입니다.
-- 전용 백스토리도 추가하면서, 현실의 역겹고 참혹하며 끔찍한 세상을 간접적으로 비판하면서, 현실의 사회 고발과 풍자를 간접적으로 비판하는 배경으로 만들면서, 각종 여러가지 인간 군상들을 기반으로 한 백스토리들을 추가할 예정입니다.
-- Parabellum 모드가 있다면, 1차 세계대전의 스타일로 무장한 왕실군과 혁명군의 참호전 병과가 추가될 예정입니다. 이미 XML 파일로 만들었지만, 기관총을 든 랫킨 기관총 사수가 무게 문제로 인해서 여분의 탄약을 들고 오지 않는다는 단점이 있어서 보류중입니다......
-- 오디세이 DLC가 나오면 알 수 없는 세력이 고도로 훈련된 초능력자 랫킨과 메카나이터 랫킨에게 변방계 행성으로 훈련 목적 및 전투력을 측정한다는 명목으로 2명의 랫킨들을 변방계 행성으로 투입시키는 시나리오를 추가할 예정입니다.
-
-+ 그 외에 추가해야 할 것들이 많지만, 하고싶은 게 너무나도 많아서 개발에 차질이 생길 수 있는점을 양해바랍니다.....
-+ "하드코어 SK" 모드팩 전용으로 개발된 랫킨 종족 모드의 콘텐츠 확장모드입니다! 절대로 일반적인 림월드 모드에 추가하지 마세요!!!
-
-ENG: Ratkin race expansion mod. Exclusive to the Hardcore SK modpack. Requires Vanilla Factions Expanded mod!
-
-{List of Added Expansion Content}
-- Factions: The Rebel faction has been added. The Revolutionary Army aims to overthrow the monarchy and establish a new regime that fosters an egalitarian and citizen-centered society. The Warlords, while initially sharing the same goals as the Rebels, have now become corrupt and unethical.
-
-{Scenario}
-1. A new scenario has been added in which the Ratkin, disillusioned with the contradictory and pre-modern society of the Ratkin Kingdom and its class-based system, join a rebellion. Relations with the Ratkin Kingdom begin as a permanent state of hostility.
-2. A new scenario has been added in which eight heavily armed Ratkin Special Forces members engage in sabotage against the Kingdom, following a mission approved for special operations against the Ratkin Kingdom. They begin heavily armed and equipped with various starting supplies and weapon research, making the difficulty level easy.
-3. The story begins from the perspective of the Ratkins, who have become refugees after their homes were destroyed by fighting between the Ratkin Kingdom, the Republic Army (Revolutionary Army), and the warlords. They begin the scenario as if they were real civilians in a war situation. They are likely to start with negative traits and may suffer from severe malnutrition.
-
-+ Some Ratkins become bandits because they have nothing to lose, while others desert and join pirate groups, and they appear in space pirate raids.
-+ The Ratkin Rebels scenario begins with permanent hostility with the Ratkin Kingdom (and therefore requires the Vanilla Faction Expanded mod). The Refugee scenario grants additional supplies if you own the HSK more content mod.
-
-{to be added}
-- The highly trained "Paratrooper" unit of the rebels (revolutionary army) and the most powerful special forces unit, the "Juggernaut" unit, will be added, and additional patches will be made in the form of drop pod raids.
-We plan to add the "Refugee League," a loose coalition of refugee ratkins seeking to escape the chaos of the civil war and establish a new home, living a peaceful life without being caught up in the conflict. We also plan to add a variety of merchant types, each with their own unique characteristics, including raw materials, food, dairy, preserved food, and scavengers.
-- I plan to indirectly criticize the disgusting, cruel, and terrifying world of reality, satirize and criticize social criticism of society, and add backstories based on the diverse human groups in the world.
-- If you have the "Parabellum" mod, it will add a Pawnkinds for "WWI-style" trench warfare unit for the Kingdom Army and the  Revolutionary Army (Rebels) . The XML file has already been created, but the machine gun-armed Ratkin Machine Gunners have the disadvantage of being heavy and unable to carry additional ammunition. Development is currently on hold...
-- If the Odyssey DLC is compatible with the HSK modpack, we plan to add a scenario where two highly trained Psychic Ratkin and Mechanite Ratkin are sent to a RimWorld planet "to test and measure their survivability and combat prowess" by an unknown, secretive force of advanced technology and science that hides its identity.
-
-+ There are many other things that need to be added, but please understand that there may be delays in development because there are so many things I want to do.....
-+ This is a content expansion mod for the Ratkin race mod developed exclusively for the "Hardcore SK" modpack! Please do not add this to a Vanilla RimWorld mod!!!
-
-RUS: Мод расширения расы Раткин. Эксклюзивно для модпака Hardcore SK. Требуется мод Vanilla Factions Expanded!
-
-{Список добавленного контента}
-- Фракции: Добавлена ​​фракция «Повстанцы». Революционная армия стремится свергнуть монархию и установить новый режим, способствующий построению равноправного общества, ориентированного на граждан. «Военачальники», изначально разделявшие цели Повстанцев, теперь стали коррумпированными и безнравственными.
-
-{Сценарий}
-1. Добавлен новый сценарий, в котором Раткины, разочаровавшись в противоречивом и несовременном обществе Королевства Раткинов и его классовой системе, присоединяются к восстанию. Отношения с Королевством Раткинов изначально носят характер постоянной враждебности.
-2. Добавлен новый сценарий, в котором восемь до зубов вооруженных бойцов спецназа Раткин совершают диверсию против Королевства, следуя миссии, одобренной для специальных операций против Королевства Раткин. Они начинают игру с до зубов вооруженными бойцами, различными стартовыми припасами и оружием, что делает уровень сложности низким.
-3. История начинается с точки зрения Раткинов, ставших беженцами после того, как их дома были разрушены в результате столкновений между Королевством Раткинов, Революционной армией Республики и военачальниками. Они начинают сценарий как обычные мирные жители, участвующие в войне. Скорее всего, у них будут негативные черты характера, и они могут страдать от серьёзного недоедания.
-
-+ Некоторые Раткины становятся бандитами, потому что им нечего терять, в то время как другие дезертируют и присоединяются к пиратским группировкам, а затем участвуют в набегах космических пиратов.
-+ Сценарий «Повстанцы Раткина» начинается с постоянной вражды с Королевством Раткина (и, следовательно, требует мода «Vanilla Faction Expanded»). Сценарий «Беженец» даёт дополнительные ресурсы, если у вас установлен мод «HSK more content».
-
-{будет добавлено}
-- Будут добавлены высококвалифицированный отряд «Десантник» повстанцев (революционной армии) и мощнейший отряд спецназа «Джаггернаут», а также будут добавлены дополнительные обновления в виде рейдов с использованием десантных капсул.
-- Я планирую косвенно критиковать отвратительный, жестокий и ужасающий мир реальности, высмеивать и критиковать социальную критику общества, а также добавлять предыстории, основанные на различных человеческих группах в мире.
-- Если у вас установлен мод "Parabellum", он добавит Pawnkinds для позиционной армейской единицы в стиле Первой мировой войны для Королевской армии и Революционной армии (повстанцев). XML-файл уже создан, но пулемётчики Ratkin имеют недостаток: они тяжёлые и не могут нести дополнительный боезапас. Разработка в настоящее время приостановлена...
-- Если дополнение Odyssey будет совместимо с модпаком HSK, мы планируем добавить сценарий, в котором два высококвалифицированных Раткина-Психика и Раткина-Механита будут отправлены на планету RimWorld «для проверки и измерения их выживаемости и боевого мастерства» неизвестной, секретной силой с передовыми технологиями и наукой, которая скрывает свою личность.
-
-+ Есть еще много других вещей, которые нужно добавить, но, пожалуйста, поймите, что могут быть задержки в разработке, потому что есть так много вещей, которые я хочу сделать...
-+ Это мод, расширяющий контент для мода расы Раткин, разработанный эксклюзивно для модпака "Hardcore SK"! Пожалуйста, не добавляйте его в мод Vanilla RimWorld!!!
-
-
-	</description>
-    <package_id>TabbyMackerel.RatkinExpendedSK</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-05-27T03:18:33+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.2</version>
-      <version>1.3</version>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>OskarPotocki.VanillaFactionsExpanded.Core</package_id>
-        <display_name>Vanilla Expanded Framework</display_name>
-        <steam_workshop_url>https://steamcommunity.com/sharedfiles/filedetails/?id=1854607105</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>Solaris.RatkinRaceMod</package_id>
-        <display_name>NewRatkinPlus</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -2500,26 +1890,11 @@ You may also leave comments on the Steam page. If you are reporting a bug, make 
     <owner>TheLoneTec</owner>
     <repo_name>Diseases-Overhauled</repo_name>
     <mod_root_path/>
-    <name>Diseases Overhauled</name>
-    <description>Integrates following features into RimWorld:
- - Overhaul of all existing diseases and addition of new ones 
- - Some experimental brain surgery
- - Additional drugs
-
- ...and some things more...
-
-Credits and Thanks to...
- - PhileasFogg for the original mod!
- - Mystikvm for the update to B19
- - Jabbamonkey, for his/her textures packs, which I used in some small parts as starting point for my drug textures.
- - Marnador, for the RimWor(l)d font.
- - Tynan, for this great game!</description>
-    <package_id>Ogliss.Mythos.DiseasesOverhauled</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2025-05-28T12:21:25+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
+    <supported_versions/>
     <preview_image>About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -2823,53 +2198,11 @@ See: https://github.com/zachary-foster/MineralsExtra for detailed documentation.
     <owner>TheLoneTec</owner>
     <repo_name>Paper-Pattern-Compatible-Body-2-HSK</repo_name>
     <mod_root_path/>
-    <name>Paper Pattern and Compatible Body 2 HSK Patch</name>
-    <description>
-	Patches to make HSK races conform to Compatible Body 2 and use Paper Pattern for apparel. \nRecommend [NL] Custom Coordinate Offsets https://steamcommunity.com/sharedfiles/filedetails/?id=1909870211. \nRecommend UnderWhere https://steamcommunity.com/sharedfiles/filedetails/?id=1870010563. \nRecommend USE Set Apparel Draw Order https://steamcommunity.com/sharedfiles/filedetails/?id=2828788563
-	</description>
-    <package_id>TheLoneTec.PaperP.CB2.HSK</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2025-02-20T11:27:53+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.3</version>
-      <version>1.4</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>skyarkhangel.HSK</package_id>
-        <display_name>Hardcore SK</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>Imranfish.XMLExtensions</package_id>
-        <display_name>XML Extensions</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2574315206</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>nalsnoir.ApparelPaperPattern</package_id>
-        <display_name>[NL] Apparel Paper Pattern</display_name>
-        <steam_workshop_url>https://steamcommunity.com/sharedfiles/filedetails/?id=2480887589</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>WRK.APPBodyTypeOverrider</package_id>
-        <display_name>APP BodyType Overrider Extension</display_name>
-        <steam_workshop_url>https://steamcommunity.com/sharedfiles/filedetails/?id=2839443438</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>Nals.CompatibleBody2</package_id>
-        <display_name>[NL] Compatible Body 2</display_name>
-        <steam_workshop_url>https://steamcommunity.com/sharedfiles/filedetails/?id=1906148376</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>XeoNovaDan.VisiblePants</package_id>
-        <display_name>[XND] Visible Pants</display_name>
-        <steam_workshop_url>https://steamcommunity.com/sharedfiles/filedetails/?id=2264108215</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>WRK.THIGAPPE</package_id>
-        <display_name>The Holy Invention - Grand Apparel Paper Pattern Extension</display_name>
-        <steam_workshop_url>https://steamcommunity.com/sharedfiles/filedetails/?id=2839518933</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -2877,14 +2210,11 @@ See: https://github.com/zachary-foster/MineralsExtra for detailed documentation.
     <owner>TheLoneTec</owner>
     <repo_name>Relation-Based-Trading</repo_name>
     <mod_root_path/>
-    <name>Relation Based Trading</name>
-    <description>Adjusts trader stock based on faction relations. Better relations unlock higher tech level items. \n Thanks to Sonalt and help from Lightwave.</description>
-    <package_id>thelonetec.relationbasedtrading</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2025-10-16T18:17:50+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
+    <supported_versions/>
     <preview_image>About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -2920,27 +2250,11 @@ See: https://github.com/zachary-foster/MineralsExtra for detailed documentation.
     <owner>TheLoneTec</owner>
     <repo_name>Soft-Warm-Beds-HSK</repo_name>
     <mod_root_path/>
-    <name>[JPT] Soft Warm Beds HSK</name>
-    <description>
-Have you ever wondered why is it that we just need stone blocks or steel to build a bed, while wool and fur pile up on the warehouse, unused? Do you get a feeling it would be way more comfortable to lay down on something soft? And what if that cozy bed could also help with the freezing cold? Well, that's what this mod is all about!
-Now your beds will only provide full comfort if you add some mattress, pillows and a blanket - or a bedding set, to simplify - which can be made at your regular tailor bench or crafting spot. More than that: depending on what these are made of, your beds can get even more comfortable than the regular ones, affecting their effectiveness in providing rest as well. Also, the material insulation properties carries over to the bed, helping keep your pawns warm.
-But blankets, of course, can't help with the heat. For those playing on tropical climates, we included a tropical alternative to beds: hammocks! How come nobody thought of that before? These cheap hanging rigs may not be as comfortable as a full bed, but they do help cooling off. And being cheap and light, they can also be used as travel beds, just like bedrolls!
-  </description>
-    <package_id>JPT.SoftWarmBedsHSK</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-04-15T18:04:31+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.2</version>
-      <version>1.3</version>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>UnlimitedHugs.HugsLib</package_id>
-        <display_name>HugsLib</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/818773962</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -2948,29 +2262,11 @@ But blankets, of course, can't help with the heat. For those playing on tropical
     <owner>TheLoneTec</owner>
     <repo_name>Tecs-Assorted-Patches</repo_name>
     <mod_root_path/>
-    <name>Tec's Assorted Patches</name>
-    <description>
-	A lot of HSK patches
-	</description>
-    <package_id>TheLoneTec.TSAP</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-05-11T13:35:36+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.3</version>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>skyarkhangel.HSK</package_id>
-        <display_name>Hardcore SK</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>Imranfish.XMLExtensions</package_id>
-        <display_name>XML Extensions</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2574315206</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -2996,22 +2292,11 @@ Water freezes and turns to ice with different depths, if you use Soil Relocation
     <owner>Watcher011</owner>
     <repo_name>HSK-Watcher-Dead-Space-Main-</repo_name>
     <mod_root_path/>
-    <name>HSK Watcher Dead Space</name>
-    <description>
- «За эту модификацию никто не несёт ответственности. Ни за повреждённые данные, ни за чёрную жидкость на стенах. Ни за голоса, что будут звать вас по имени в пустоте. Ни за то, что близкие перестанут быть собой, а вы — помнить, кем были. Автор уже мёртв. Его сигнал потерян. Мы все — часть одного организма.Маркер уже здесь. Наблюдатель XI. Последняя передача. Кислород: 2%.»
-  </description>
-    <package_id>HSK.Dead.Space</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-11-22T09:31:12+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.6</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>About/preview.png</preview_image>
   </repository>
   <repository>
@@ -3144,42 +2429,11 @@ Water freezes and turns to ice with different depths, if you use Soil Relocation
     <owner>waterstark</owner>
     <repo_name>rimworld-cursor-keeper</repo_name>
     <mod_root_path/>
-    <name>Cursor Keeper (macOS)</name>
-    <description>Fixes the RimWorld cursor turning into the macOS arrow. macOS only.
-
-When the game runs fullscreen on a Mac, touching the top edge of the screen with the mouse can turn the game cursor into the regular macOS arrow. It stays that way until you switch to another app and back. If you scroll the map by moving the mouse to the screen edge, this happens all the time.
-
-This mod notices the swap and brings the game cursor back as soon as the mouse is back in the game. The performance cost is negligible.
-
-- Works with the vanilla cursor and with RimThemes cursors.
-- Does nothing on Windows and Linux.
-- Safe to add to or remove from an existing save.
-
----
-
-Возвращает игровой курсор RimWorld, когда macOS подменяет его стрелкой. Только для macOS.
-
-Если играть на Mac в полноэкранном режиме, после касания мышью верхнего края экрана игровой курсор может смениться обычной стрелкой macOS. Стрелка остаётся до переключения на другое приложение и обратно. Если двигать карту, подводя мышь к краю экрана, это случается постоянно.
-
-Мод замечает подмену и возвращает игровой курсор, как только мышь снова оказывается в игре. На производительность почти не влияет.
-
-- Работает с обычным курсором и с курсорами RimThemes.
-- На Windows и Linux ничего не делает.
-- Можно добавить или убрать в уже начатой игре.
-
-Source code / Исходный код: https://github.com/waterstark/rimworld-cursor-keeper</description>
-    <package_id>waterstark.cursorkeeper</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-11-23T12:15:15+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.6</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -3339,20 +2593,11 @@ CHANGE LOG  Update 1
     <owner>xenomacabre</owner>
     <repo_name>VilesMods</repo_name>
     <mod_root_path>Vile REQUISITE - SK_Fences and Floors</mod_root_path>
-    <name>VileRequisite-Fences And Floors by HSK</name>
-    <description>
-This mod adds 4 new styles of flooring and 4 fences (3 perimeter fences and a smaller defensive barrier). Fences are gathered into their own menu category and research requirements have been applied where appropriate. Plywood paneling and the simple wood fence are available from the beginning and are relatively simple to construct. Upon completing the Machining research requirement access to chainlink fencing, high security fencing, the security barrier, steel grate flooring, and metal panel flooring is made available. The last addition, sensor panel flooring, becomes constructable upon completing a new research project: "Reactive Flooring."
-
-Some additions exhibit special qualities. Steel grating has an inherent bonus to cleanliness due to most dust and detritus falling cleanly through the grate. Wood and chainlink fences can be fired through while providing a small amount of cover. The security barrier can be walked over (though with some difficulty), much like vanilla sandbags, but still provide good cover from incoming fire. Lastly, sensor panels include advanced electronics, sensors, and networking components within their design. They are expensive and difficult to construct but react to the presence of pedestrians moving overhead by optimizing their surface to the users stride resulting in a more pleasant walk.
-
-Viles notes:
-Wood fence overwrites the new vanilla fence. Also changed some values here and there to work with my other mods.</description>
-    <package_id>skyarkhangel.FencesAndFloorsVileUpdate</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2025-02-14T20:53:08+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
+    <supported_versions/>
     <preview_image>Vile REQUISITE - SK_Fences and Floors/About/Preview.PNG</preview_image>
   </repository>
   <repository>
@@ -3486,54 +2731,11 @@ Patched for Hardcore SK 1.5 by TheLoneTec and Vile Heathen with original texture
     <owner>xenomacabre</owner>
     <repo_name>VilesMods</repo_name>
     <mod_root_path>Vile's Amuse Bouche</mod_root_path>
-    <name>Vile's Amuse Bouche</name>
-    <description>
-This mod adds content for your discerning palate. No more boring generic "fine meals", and almost all ingredients have unique recipes.
-	  
-I've started a blog and Patreon for my mods! Check it out, and support me if you wish - I'm also taking commissions! 
-http://patreon.com/vileheathen  
-Thank you everyone for the continued feedback. Special thanks to Sidfu, Pautinich, and Kamil for their patronage :Raises Wineglass of Soup:
-  
-Dozens of new meals to make. 
-
-Late-game high-cuisine recipes. 
-
-Completely re-engineered meal hediff system. 
-
-13 categories of foods grouped by hediffs. 
-
-New hot pepper crops, resources.
-
-New deep-fryer building.
-
-Version 1.14 - (Ideology Support) - Adds support for veg/carn versions of the vanilla analogs, with improved textures. Adds Seitan, a meat substitute made of wheat, and tofu can now be eaten by vegetarians.
-
-Version 1.13 (Forgotten Update) - Gruel added, which is made of unmilled grains and has a mood debuff. Soup is now available in neolithic era.
-			 - Added cross-mod support with The Forgotten (part 1)
-
-Version 1.12 (Hearth Update) - Open Hearth added. Works like a campfire, but expensive to build, can cook soup, and much more efficient. Not as fancy as the regular hearth.
-
-Version 1.11 - Updated for Rimworld 1.3
-
-Version 1.0
--Updated for Research Overhaul.
--Cornmeal added back into game.
-
-	  
-  
-</description>
-    <package_id>ViTech.HCSKamusebouche</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-05-29T11:40:22+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>Vile's Amuse Bouche/About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -3569,101 +2771,11 @@ This mod is still in the early stages and there may be some typos and balancing 
     <owner>xenomacabre</owner>
     <repo_name>VilesMods</repo_name>
     <mod_root_path>Vile's Biomes From The Ground Up</mod_root_path>
-    <name>Vile's Biomes: From The Ground Up</name>
-    <description>Version 0.13A - 1/25/2022 - Seasonal Weather mod doesn't seem to be working, so please disable it (If removing Seasonal Weather breaks your savegame, re-enable seasonal weather but delete everything in VP_SK_Seasonal Weather/Patches/). Patching/adjusting biome base weathers to compensate, but likely will need some balance adjustment as we test it. Savanna will alternate a lot between month-long monsoon rains and droughts. Added harvestable caribou moss and bearberries from the Tundra to make it more playable. Adjusted grow-rate of grasses for cold biomes and moved some around a bit. More balance tweaks here and there and more to come.
-
-Version 0.12A - 1/19/2022 - Remixed boreal a bit, added back in missing water terraforms, fixed yet another framerate issue (should be final this time). Keep the feedback comin'!
-Version 0.11A - 1/18/2022 - fixed issue affecting framerate during cold weather, missing textures, improves some textures.
-Version 0.1A - 1/17/2022
-	
-Dislaimer: This is a brand new mod, which means it needs some testing. By reading this, you agree to offer your soil in exchange for early access to this mod. That is to say, please send me feedback on discord if anything seems weird or buggy, or if something just looks off. And before you ask, yes, you'll have to start a new game, or at least move your colony to a new tile so the biome can regenerate. I also recommend using the patched Seasonal Weather mod with this.
-
-I've started a blog and Patreon for my mods! Check it out, and support me if you wish. 
-http://patreon.com/vileheathen  
-Thank you everyone for the continued feedback. Special thanks to Sidfu, Pautinich, and Kamil for their patronage :Raises Wineglass of Bog Water:
-
-Biomes: From The Groud Up overhauls biomes... from the ground up. Here's the dirt:
-	
-1. Retextures nearly every plant and tree and adds many new ones. Some are harvestable, some are purely aesthetic.
-2. Repopulates biomes to be more realistic, but more importantly, more distinct from one another.	
-3. Retextures (moved from Hardcore Renovation) and revises terrains, and adds several new ones to further give the biomes more distinction.
-4. Terrain generation is revised to form more unique landmasses in some biomes.
-5. Trees more likely to grow in groves (moved from Wood You Please).
-6. Terraforming revised to be (hopefully) more streamlined - it's a balancing work in progress.
-7. Scatterables removed from ice and sand (those ugly blotches that are always there)
-8. Adds a few new foods to go with the new plants (bog cranberries, wetland cattails, desert prickly pears, and brought back blueberries which grow in taiga and boreal)
-9. Biomes have seasonal weather (requires supporting mod), some have wet and dry seasons, wildfire seaons, hurricane seasons, etc. 	
-	
-Now for what's new and different:
-
-___SOILS!___
-New and revised soils are based off of US Soil Taxonomy (which isn't really important unless you're a nerd). They're listed in order of fertility:
-
-Rich Soil - Alluvium - typically only found around ponds and in small patches.
-Grassland Soil - Mollisol - Found in the savanna.
-Fertile Soil - Alfisol - Found in termperate forests, equivalent of vanilla "soil"
-Volcanic Soil - Andisol - Currently only found in small patches in rainforests, but can be terraformed with ash.
-Red Clay Soil - Ultisol - Found in rainforests. It turns out rainforests don't have great soil.
-Marshy Soil - Mineral Hydric Soil - Found in wetlands
-Leached Soil - Oxisol - Found in rainforests.
-Mossy Soil - Spododsol - Found is boreal forests and tundra in smaller amounts.
-Arid Soil - Aridisol - Found in deserts.
-Muck - Sapric Histosol - Found in Tropical Swamps. Contains moderate amounds of peat and organic matter.
-Cracked Clay - Vertisol - Found in deserts. Nutrients and be extracted via terraforming.
-Weak Soil - Inseptisol - Young soils found in boreak forests.
-Mucky Peat - Hemist Histosol - Found in temperate swamps. Contains a fair amount of peat and some organic matter.
-Turbulent Soil - Gelisol (Turbels) - Rocky tundra soil. 
-Peat Soil - Fabrist Histosol - Found in Bogs. Contains high amounts of peat.
-Undeveloped Soil - Entisol - Found near rock forms and gravel.
-Coarse Sand - Found in beaches and deserts with barely any nutrient value.
-Desert Sand - Dune sand found in extreme deserts. Nothing can grow here and it's hard to walk on.
-Gravel - Relatively unchanged apart from new texture.
-Desert Pavement - A strange formation sometimes found in deserts.
-Bog Water - Highly acidic water found in bogs.
-Swamp Water - Found in temperate swamps.
-Black Water - Found in tropical swamps.
-Ice - Good ol' ice. 
-Clear Ice - Smooth ice which is very hard to traverse.
-Frozen Snow - Easier to walk on than ice.
-
-___NEW PLANTS!___
-There are lots of new plants. Here are a few:
-
-TREES and SHRUBS:
-Kapok Tree: Gigantic trees found in the rainforest (experimental two-layer texture).
-Spruce Tree: Found in bogs and cold regions.
-Acacia Tree: Found in savannas and deserts.
-Juniper: Coniferous shrub found in colder regions.
-
-EDIBLE:
-Blueberry.
-Cranberries: Only found in bogs.
-Prickly pear: Found in savannas and deserts.
-Cattail: Found in wetlands.
-
-GRASSES and MOSSES:
-Sedge
-Rush
-Swampgrass (grows in water)
-Lawn Grass
-Peat Moss: Can be harvested for fertilizer
-Bearberry: Decorative tundra groundcover
-Caribou Moss
-
-___NOTES___
-
-Cattail and swampgrass currently have this thing where they appear in places they should when you first generate the map, but will disappear immediately. It shouldn't affect gameplay.
-
-Some pretty drastic changes were made to some of the biome generation. It's impossible for me to test every possible iteration, so please send feedback if you find anything weird.
-
-
-
-</description>
-    <package_id>xenomacabre.HSKBiomes</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-05-29T11:40:22+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.5</version>
-    </supported_versions>
+    <supported_versions/>
     <preview_image>Vile's Biomes From The Ground Up/About/preview.png</preview_image>
   </repository>
   <repository>
@@ -3671,38 +2783,11 @@ Some pretty drastic changes were made to some of the biome generation. It's impo
     <owner>xenomacabre</owner>
     <repo_name>VilesMods</repo_name>
     <mod_root_path>Vile's Hardcore Renovation</mod_root_path>
-    <name>Vile's Hardcore Renovations</name>
-    <description>
-Adds lots of floors and hand-drawn walls, doors, and more. Requires Vile's Wood You Please mod, which integrates different wood types from tree species. For instance, oak hardwood floors are different than pine hardwood floors. 
-
-Special thanks to TheLoneTec for his coding/development contributions. 
-	
-Update 4.1 (Biomes FTGU support) - 1/17/2022
-	Natural terrain textures are removed and are now part of Biomes: From The Ground Up, which overhauls and retextures biomes.
-	
-  </description>
-    <package_id>xenomacabre.HCSKwallsandfloorsreduxeno</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-05-29T11:40:22+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>skyarkhangel.FencesAndFloorsVileUpdate</package_id>
-        <display_name>HSK Fences and Floors: Vile's Patch</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>skyarkhangel.realisticterraform</package_id>
-        <display_name>HMC Realistic Terraforming</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>ViTech.HCSKWood</package_id>
-        <display_name>Wood You Please</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>Vile's Hardcore Renovation/About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -3710,105 +2795,11 @@ Update 4.1 (Biomes FTGU support) - 1/17/2022
     <owner>xenomacabre</owner>
     <repo_name>VilesMods</repo_name>
     <mod_root_path>Vile's Hell Bent for Leather Tanning</mod_root_path>
-    <name>Vile's Hell Bent for Leather Tanning</name>
-    <description>
-=====================================
-VILE'S HELL BENT FOR LEATHER Tanning 
-V.0.3
-AUG.16.2022
-=====================================
-
-Hell Bent for Leather Tanning is another supplement to Vile's overhaul system which adds, uhhhh, leather tanning. 
-
-This is currently in early alpha, and I have very limited time for testing so I'm humbly relying on help for feedback and bug reports. So, um, take that as both a disclaimer and a plead. I will try to make updates daily. Thanks in advance!
-
-Some feedback I would appreciate:
-	- Missing/wrong textures (note that the leather colors will likelye change)
-	- Missing or broken recipes
-	- Balance issues with recipes and materials
-	- Elements that just don't seem "fun"
-	- Content you want to see
-	- Any other bugs or things that don't seem right
-	
-Notes for fellow modders and patchers at the end of this doc!
-
-=====================================
-QUICK GUIDE / WHAT'S NEW
-=====================================
-
-Hides and Skins: When you butcher an animal, you now get hides, skins and furs instead of leather. This makes the production chain more challenging, but it also gives you options and new materials and colors to play with. 
-
-Once you get going, you'll have a choice once you're ready to tan your hides. You can produce full-grain leathers, which uses the entire thickness, showing the true grain of the skin. It's the superior option. Because blemishes of the hide's surface must be cut off, there is wasted product in the form of strips, which can later be made into poor-quality bonded leather. Your other option is to split the hide. This will give you an unfinished "top-grain" leather where the blemishes are sanded off so you get more leather for your dollar. That's not all - you also get the split leather, or the flesh-side of the leather. This is suede. It kinda sucks but it breathes nicely and can made into "genuine leather". The top-grains leathers can also be dyed and processed into embossed finished leather, nubuck, and upholstry leather. There are also ways to produce ultra-grade leathers using products harvested from Feenix, Kirins, Thrumbos and similar animals.
-
-ROTTING AND CURING: Raw skins and hides will eventually rot unless you cure them or freeze them. There are two ways to cure hides:
-
-- Drying Rack: Small skins can be air dried, but thicker hides must be cured with salt or ash. Takes over a day.
-
-- Brining Station: Soak skins and	 hides in brine. Uses salt as fuel, and can be done quiclkly be a colonist.
-
-- Freezing: Just throw it in a freezer.
-
-LEATHER TANNING: Hides and skins must be tanned to become useable leather.
-
-- Brain Tanning: A traditional method using animal innards and smoking at a campfire. Produces only buckskin. Neolithic Tech.
-
-- Vegetable Tanning: A method that uses tannins from tree bark to tan the hide. Can take over a day.
-
-- tree bark is now produced when cutting wood.
-
-- Chrome Tanning: A method of tanning that uses chromium. Fast and done in large batches, but long exposure to the tanning drum can cause serious heath effects.
-
-=====================================
-LLEATHER GRADES (and their bet uses)
-=====================================
-FULL-GRAIN LEATHER - Premium leather. Uses the whole hide, with wasted strips leftover.
-	Breathable Leather 
-	Exotic Leather
-	Heavy Leather 
-	Durable Leather	
-	Stock Leather	
-	Light Leather
-	Soft Leather
-	Sterile Leather
-	Warm Fur
-	Rugged Fur
-	Heavy Fur
-	Fine Fur
-	
-TOP-GRAIN LEATHERS - Instead of using the full grain, the leather can be split. The top part can be processed later into more useful leathers and dyed various colors.
-	Unfinished Leather	
-	Finished Leather
-	Nubuck
-	Upholstry Leather
-	
-SPLIT LEATHERS et al - The flesh side of the split. Not as good quality as the top grain.
-	Suede 
-	Genuine Leather
-	Bonded Leather(made from leftover leather strips)
-	
-ULTRA-GRADE LEATHER - Large beasts like Feenix and Thrumbo drop resources when butchered that can be mixed with leathers to produce superior leathers.
-	Ventan Leather (compare to Feenix Leather)
-	Thermatan Leather (compare to Kirin leather)
-	Armatan Leather (best for armor)
-	Hygieiatan Leather (best for hospitals)
-	
-Hard Leather Materials: New and revised materials that can be used in place of metal in certain armor recipes and clothing.
-	Rawhide
-	Cuir Bouilli (aka boiled leather)
-	Chitin
-	Dragon Scales (from wyvern, kirin, feenix)
-
-=====================================
-MODDING / PATCHING NOTES:
-=====================================
-Hide defs are new, most leather defs are patched from existing defs. So if you add another mod which adds new pawns, you will need to change the "leatherType" to one of the new hide defs. Furthermore, you'll want to reduce the "leatherAmount" by 1/5th since tanning multiplies the ingredients by 5-ish. 
-
-</description>
-    <package_id>vitech.leathertanning</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-04-11T01:27:16+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.5</version>
-    </supported_versions>
+    <supported_versions/>
     <preview_image>Vile's Hell Bent for Leather Tanning/About/Preview.jpg</preview_image>
   </repository>
   <repository>
@@ -3816,107 +2807,11 @@ Hide defs are new, most leather defs are patched from existing defs. So if you a
     <owner>xenomacabre</owner>
     <repo_name>VilesMods</repo_name>
     <mod_root_path>Vile's Materials Science</mod_root_path>
-    <name>Vile's Materials Science</name>
-    <description>Version 0.1
-This is the final major part of the Vile's series of overhaul mods for Hardcore SK. It finishes what Metallurgy and Pre-Industrial Overhaul started, namely, adding realism, complixity, and streamlines and rebalances materials while making it a bit more intuitive. Unlike Metallurgy though, it doesn't add a lot more steps in the production chain. Here's a rundown of the overhaul:
-        
-    CHANGES and ADDITIONS:
-    - New Ore Refining system. "Iron Ore", "Tin Ore" replaced with "Magnetite" and "Cassiterite" etc. These are refined to their base elements at the Metal Extraction Plant. Inspired by Angel's Factorio mod.
-        - With improved techology and the Electrolytic Refinery, more and new base metals can be extracted from the ores at the expense of work speed and electrical power.
-    - Labels and descriptions are improved to make finding materials and knowing which ones to use easier.
-    - Most materials revised, with many added ones, including alloys, plastics, textiles, etc.
-    - A revised materials tier system: Tiers are divided by tech level, but each material within each tier does something it excels at over the others. Suggested uses are easily laid out in the descriptions.
-    - Revised recipes for items and buildings, to utilize the new materials and add realism.
-    - Rimefeller overhaul, with an expanded polymer industry. 
-        - Petrochemical byproducts include ethylene, benzene, petroleum coke, etc. 
-        - Instead of only "plastic" you have PVC, polycarbonate, fiberglass, aerographene, and more.
-    - A few intermediate materials are replaced with things that make more sense. No more "compound paste" and "paraffins". Now we have "epoxy resin" and "teflon".
-    - Added a new "chemistry station" for new chemicals such as lye, chlorine, etc.
-    - Plant wax replaces paraffins as a fuel for candles.
-    - Coin minting added. Refining galena ore gives you "pure silver".
-    - IMPORTANT! The electrylytic refinery must be linked (near) to the metal extraction plant to refine ores, and the chemistry station must be linked to the loom to make advanced textiles. Note that these recipes don't appear in the wikirim. Looking into it.
-    - And of course, tons of new and revised textures.
-
-    ROADMAP:
-    - Cool spreasheets and stuff because those are fun.
-    - Nucleosynthesis Converter recipes.
-    - Make stuff masks for some MS building textures.
-    - Add 2 new concrete types.
-    - Update mineral/rock textures.
-    - Insulation Support for Celcius mod.
-    - New refinery building textures.
-    - Integrate new glass types with Windows.
-    - Revamp late-game power generation. Perhaps add geothermal drilling.
-    - Rimatomics defense materials.
-    - Various buildings and recipes as I come across them, or are brought to my attention.
-    - HSK currently doens't work well with the “heat” damage type. This will improve as we go into 1.4.
-    
-    Many of my other mods are updated to work with this, so make sure to get the latest of those.
-    
-	Requires Community framework. A copy is included, but also available on steam workshop or github https://github.com/ISOR3X/communityframework.
-
-	I've started a blog and Patreon for my mods! Check it out, and support me if you wish - I'm also taking commissions! 
-	http://patreon.com/vileheathen  
-	Thank you everyone for the continued feedback. Special thanks to Sidfu, Pautinich, and Kamil for their patronage.
-    
-	</description>
-    <package_id>vitech.materialsscience</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-08-06T14:30:15+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>https://steamcommunity.com/workshop/filedetails/?id=2009463077</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>zacharyfoster.minerals</package_id>
-        <display_name>Minerals</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>dubwise.dubsbadhygiene</package_id>
-        <display_name>Dubs' Bad Hygiene</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>skyarkhangel.survivaltoolslite</package_id>
-        <display_name>Survival Tools Lite</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>dubwise.rimatomics</package_id>
-        <display_name>Rimatomics</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>vitech.metallurgy</package_id>
-        <display_name>Vile's Metallurgy</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>vitech.leathertanning</package_id>
-        <display_name>Vile's Hell Bent for Leather Tanning</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>ViTech.HCSKWood</package_id>
-        <display_name>Wood You Please</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>Dubwise.Rimefeller</package_id>
-        <display_name>Rimefeller</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>skyarkhangel.HSK</package_id>
-        <display_name>Core SK</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>Vile's Materials Science/About/Preview.jpg</preview_image>
   </repository>
   <repository>
@@ -4116,13 +3011,11 @@ With BiomesKit as a dependency, you too can make your own biomes mod with minima
     <owner>xenomacabre</owner>
     <repo_name>VilesMods</repo_name>
     <mod_root_path>Vile's Testing Ground</mod_root_path>
-    <name>Vile's Testing Grounds</name>
-    <description>A place where I'm testing out new textures and tweaks before implementing them into my mods or core SK.</description>
-    <package_id>vitech.tweaks</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-07-01T14:59:13+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.5</version>
-    </supported_versions>
+    <supported_versions/>
     <preview_image>N/A</preview_image>
   </repository>
   <repository>
@@ -4130,75 +3023,11 @@ With BiomesKit as a dependency, you too can make your own biomes mod with minima
     <owner>xenomacabre</owner>
     <repo_name>VilesMods</repo_name>
     <mod_root_path>Vile's Wood You Please</mod_root_path>
-    <name>Vile's Wood You Please</name>
-    <description>
-Update 1.2 - 1/20/2020 - Added acacia wood.  
-Update 1.1: No major changes, but the new mod Biomes: From The Ground Up, is meant to pair well with this mod.	  
-	  
-HEY! You want some planks? Planks come from trees. There's lots of different kinds of trees. Planks can be made into all sorts of cool things. Can you? Didn't think so. This is hardcore SK. It's hardcore, like the heartwood of a tree. Show these trees the respect they deserve. Now stop complaining and drink your maple syrup.
-	    
-I've started a blog and patreon for my mods! Check it out, and support me if you wish - I'm also taking commissions! 
-http://patreon.com/vileheathen
-		
-Version A0.1  
-This is super flipping early alpha. It's a huge overhaul of logs and planks, so I'm not entirely sure how it will affect all other parts of the game or other mods yet. If anything seems weird, recipes broken, etc, please let me know on the HSK Discord.
-
-What does this mod change?
-Logs and planks are unique to their tree species and have color and specs rebalanced for realism and a more distinctive gameplay based on biome. 
-I highly recommend using this with the my new Hardcore Renovations mod which fully takes advantage of these new wood types in floors and walls.
-
-Basic info:  
-
-Felled trees now produce larger, but fewer logs (with Bamboo as the exception. It's not a tree anyway.), and can't be used as fuel except in advanced furnaces (TBD). A new woodsplitting spot (much like the butcher spot) allows colonists to split the logs into firewood which can be used for crafting redimentary things like arrows, clapboard floors and walls, as fuel, or can be further split into kindling for fueling torches, etc.
-
-I. Wood is now divided into three categories (in order of the janka scale of hardness):
-
-Softwoods:
-	  Cecropia
-	  Pine
-	  Willow
-	  Redwood
-	  Cypress
-	  Poplar
-Hardwoods:
-	  Maple
-	  Teak
-	  Birch
-	  Oak
-      Acacia
-	  Bamboo
-Ultra-hard:
-	  Drago
-	  Mangrove
-
-Softer woods tend to offer less HP, but are often easier to work with and the trees are easier to cut. Technically, some of the softwoods are actually hardwoods, but I'm basing this off their actual hardness, not official designations.
-Harder woods also produce more firewood since they can be chopped into smaller pieces.  
-	  
-II. Tree generation has changed.
-	  1. Growing time and harvest amount has been adjusted for realism and balance. 
-	  2. Most trees are now more likely to grow in groves. This means if you want to harvest a particular type of wood, you can target specific parts of the map to do so. Use the magnifying glass feature on the minimap or the Object Seeker to help find the groves.	  
-
-III. New Woodsplitting Spot is an ingredientless building for splitting logs into firewood and kindling early game. Obviously slower than the workbench.
-
-IV. Anywhere there was a vanilla wood log, there is now "firewood". Anywhere there was vanilla wood planks, there is now plywood. Plywood can be made out of scraps of logs or planks, much how patch leather is made. 
-	  
-Feedback is appreciated. Thanks!
-
-Update Sept 26, 2021 - Lowered splitting spot workspeed, but also lowered recipe work. Also, you can now build the woodcutting table out of planks if you wish, for increased workspeed.	  
-
-</description>
-    <package_id>ViTech.HCSKWood</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2026-07-01T14:59:13+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>brrainz.harmony</package_id>
-        <display_name>Harmony</display_name>
-        <steam_workshop_url>steam://url/CommunityFilePage/2009463077</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>Vile's Wood You Please/About/preview.png</preview_image>
   </repository>
   <repository>
@@ -4206,32 +3035,11 @@ Update Sept 26, 2021 - Lowered splitting spot workspeed, but also lowered recipe
     <owner>xenomacabre</owner>
     <repo_name>VilesMods</repo_name>
     <mod_root_path>Vile's Work Tab for Big Fonts</mod_root_path>
-    <name>Vile's Visible</name>
-    <description>
-=====================================
-VILE'S Work Tab for Big Fonts        
-=====================================
-This mod is a minor accessibility mod meant to make the microscopic work tab information easier to see. It is meant to work with the new Vile RimThemes.
-
-- Changes the labels of jobs in the work tab, so instead of Craft: "Do Bills at Neolithic Craft" (which appears as "Do Bills at Ne..." in larger fonts), it's shortened to just "Neolithic".
-- Work Types are now ALL CAPS so that they stand apart more from the work defs when you open the worktype to see the subjobs. 
-- Some things are moved around. If you don't want that, delete the "reorganized" folder in Patches, and "WorkTypes.xml" in Defs. 
-
-New WorkTypes:
-MISC - This is mostly unusued junk. Stuff that may be required by other mods to exist, but typically aren't used in modded HSK.
-PROCESSING - This is for mosly hauling jobs that are a bit more on the crafting side. Universal Fermenter jobs are moved here, which includes things like the drying rack, tanning vats, kiln, and cementation furnace.
-BIOTECH HAULING - Simply moves some stuff out of hauling into a new work type.
-
-Some other notable changes:
-- Refill Water and Refuel Refuelable Buildings (now called "Refuel") are moved to the BASIC worktype.
-- Neolithic Crafting is moved to the SMITHING worktype
-
-</description>
-    <package_id>vitech.visible</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2024-11-12T18:40:55+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.5</version>
-    </supported_versions>
+    <supported_versions/>
     <preview_image>N/A</preview_image>
   </repository>
   <repository>
@@ -4277,60 +3085,11 @@ That's all.</description>
     <owner>Xx-Nelson-xX</owner>
     <repo_name>Parabellum</repo_name>
     <mod_root_path>Parabellum</mod_root_path>
-    <name>Parabellum</name>
-    <description>
-
-		Si vis pacem, para bellum - If you want peace, prepare for war
-
-+New Research and small compatibility patch with "Vile's Pre-Industrial" and "HSK More Content" mod
-
-The mod adds weapon, ammo, explosives, turrets, and the new update add more of them, including new balance, new research, new patches for HSK More Content and Vile's Mod(Pre-Industrial to be exact)
-
-Stuff to add combat variety and now included a chronological like progression research like how Vile did for Pre-Industrial, the mod focus on stuffs after Pre-Industrial  mostly, for now
-
-Any issue report it to me or pin me in Discord Server or in my mod Thread, I pass most of my time in the English server, any suggestion, feedback and bug report is always welcome!(I really need those), thanks for using my mod
-
-Sorry that I don't speak russian, also I am not a native English speaker, but I do speak English, Spanish and Chinese, so you are free to correct any typo I made and anyone is free to translate my mod to any other language if you want.
-
-Moved the changelog to separated text file
-
-
-[RUS - переводчик]
-
-		  Теперь поддержка русского перевода благодаря г-ну Винни Пух 
-
-		Si vis pacem, para bellum - Если хочешь мира, готовься к войне
-		
-
-+ Новое исследование и небольшой патч совместимости с модами "Vile's Pre-Industrial" и "HSK More Content"
-
-Основной целью этого мода было добавить больше оружия для базового HSK, на данный момент
-
-Мод добавляет оружие, боеприпасы, взрывчатку, турели, а новое обновление добавляет их больше, включая новый баланс, новые исследования, новые патчи для HSK More Content и Vile's Mod (точнее доиндустриальный)
-
-Материал для добавления разнообразия боя и теперь включает в себя хронологическое исследование прогресса.
-
-О любой проблеме сообщите мне или закрепите меня на сервере Discord или в моей ветке мода, я провожу большую часть своего времени на английском сервере, любые предложения, отзывы и отчеты об ошибках всегда приветствуются! (Мне они действительно нужны), спасибо за использование моего мода
-
-
-Извините, мне трудно переводить журнал изменений, но я постараюсь предоставить его.
-
-	</description>
-    <package_id>XxNelsonxX.Parabellum</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2025-01-06T04:23:31+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.2</version>
-      <version>1.3</version>
-      <version>1.4</version>
-      <version>1.5</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>skyarkhangel.HSK</package_id>
-        <display_name>Hardcore SK</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>Parabellum/About/Preview.png</preview_image>
   </repository>
   <repository>
@@ -4406,41 +3165,11 @@ Moved the changelog to separated text file
     <owner>Xx-Nelson-xX</owner>
     <repo_name>Parabellum-War-Trophy</repo_name>
     <mod_root_path>Parabellum War Trophy</mod_root_path>
-    <name>Parabellum War Trophy</name>
-    <description>
-
-		Si vis pacem, para bellum - If you want peace, prepare for war
-
-This is an extension of Parabellum Mod, the mod add any military hardware that I find fun/interesting to play with, can be something to explore CE limits or something that add challenge and variety for HSK combat.
-
-[RUS - переводчик]
-
-		Si vis Pacem, para bellum - Хочешь мира, готовься к войне
-
-Это расширение мода Parabellum, мод добавляет любую военную технику, с которой мне весело/интересно играть, может быть чем-то, чтобы исследовать ограничения CE или что-то, что добавляет сложности и разнообразия в бою HSK.
-
-Этот перевод не очень точен, извините
-
-	</description>
-    <package_id>XxNelsonxX.ParabellumWT</package_id>
+    <name>N/A</name>
+    <description>N/A</description>
+    <package_id>N/A</package_id>
     <last_commit_time>2024-04-28T08:23:56+00:00</last_commit_time>
-    <supported_versions>
-      <version>1.2</version>
-      <version>1.3</version>
-      <version>1.4</version>
-    </supported_versions>
-    <mod_dependencies>
-      <dependency>
-        <package_id>skyarkhangel.HSK</package_id>
-        <display_name>Hardcore SK</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-      <dependency>
-        <package_id>XxNelsonxX.Parabellum</package_id>
-        <display_name>Parabellum</display_name>
-        <steam_workshop_url>N/A</steam_workshop_url>
-      </dependency>
-    </mod_dependencies>
+    <supported_versions/>
     <preview_image>Parabellum War Trophy/About/Preview.jpg</preview_image>
   </repository>
 </repositories>
