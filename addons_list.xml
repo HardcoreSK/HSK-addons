@@ -34,9 +34,11 @@ this mod do:
     <name>HMC bizarre materials</name>
     <description>Version 0.21. Added few new materials and recipes.</description>
     <package_id>arpomo6.hmc.bizmat</package_id>
-    <last_commit_time>2026-06-27T18:18:27+00:00</last_commit_time>
+    <last_commit_time>2026-12-12T09:26:42+00:00</last_commit_time>
     <supported_versions>
       <version>1.5</version>
+      <version>1.6</version>
+      <version>1.7</version>
     </supported_versions>
     <preview_image>HMC bizarre materials/About/preview.png</preview_image>
   </repository>
@@ -48,7 +50,7 @@ this mod do:
     <name>HSK more content</name>
     <description>
 (ENG)
-Version 0.54.
+Version 0.55.2.
 this mod do:
 - add new weapons and ammo (EMP-ammo included too!);
 - add a new traits (some of them may be dangerous!);
@@ -61,7 +63,7 @@ It is strongly not recommended for particularly nervous or impressionable person
 Some weapon, ammo and armour textures was taken from other mods (Gun Nut, Project Itzal, [SY4] Vanilla-Friendly Weapon Pack, dianne's defaults - Weapons, Combat Extended Guns Retextured, Eccentric Tech - Foxy's Armory, Girls' frontline Weapon Pack, EVA Core, Not Only just a cannon, Vanilla XCOM Laser Weapons, ADE Advanced Turrets, AFU Cosmetic Gene Expanded, Horns and Ears and Things, DA Cosmetic Genes, Vanilla Animals Expanded, Cybernetic Warfare and Special Weapons, Wons hair and other old mods whose names I don't remember anymore unfortunately) and belong to their creators, some was taken from other games, some was made by me.
 
 (RUS)
-Версия 0.54.
+Версия 0.55.2.
 Этот мод:
 - добавляет новое оружие и боеприпасы (ЭМИ-боеприпасы в том числе!);
 - добавляет новые черты характера (некоторые из них могут быть опасны!);
@@ -74,10 +76,17 @@ P.S. Данная модификация может вызвать жжение 
 Некоторая часть текстур оружия, патронов и брони были взяты из других модов (Gun Nut, Project Itzal, [SY4] Vanilla-Friendly Weapon Pack, dianne's defaults - Weapons, Combat Extended Guns Retextured, Eccentric Tech - Foxy's Armory, Girls' frontline Weapon Pack, EVA Core, Not Only just a cannon, Vanilla XCOM Laser Weapons, ADE Advanced Turrets, AFU Cosmetic Gene Expanded, Horns and Ears and Things, DA Cosmetic Genes, Vanilla Animals Expanded, Cybernetic Warfare and Special Weapons, Wons hair и других старых модов, названия которых я уже не помню, к сожалению) и принадлежат их создателям, часть - из других игр, часть - сделана мною.
 	</description>
     <package_id>arpomo6.hmc.project</package_id>
-    <last_commit_time>2026-06-28T11:13:40+00:00</last_commit_time>
+    <last_commit_time>2026-12-28T15:32:48+00:00</last_commit_time>
     <supported_versions>
-      <version>1.5</version>
+      <version>1.7</version>
     </supported_versions>
+    <mod_dependencies>
+      <dependency>
+        <package_id>haplo.miscellaneous.beesnhoney</package_id>
+        <display_name>Misc. Bees'n'Honey</display_name>
+        <steam_workshop_url>N/A</steam_workshop_url>
+      </dependency>
+    </mod_dependencies>
     <preview_image>HSK more content/About/preview.png</preview_image>
   </repository>
   <repository>
@@ -986,7 +995,7 @@ Everything can be switched on and off in the mod settings.
 Ставите 3тью скорость и жмите ctrl+f9. Полученный архив присылаете в тему или смотрите сами.
 	</description>
     <package_id>linya.hsktpsbooster</package_id>
-    <last_commit_time>2026-12-26T10:37:44+00:00</last_commit_time>
+    <last_commit_time>2026-12-28T19:22:48+00:00</last_commit_time>
     <supported_versions>
       <version>1.6</version>
       <version>1.7</version>
