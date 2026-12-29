@@ -995,7 +995,7 @@ Everything can be switched on and off in the mod settings.
 Ставите 3тью скорость и жмите ctrl+f9. Полученный архив присылаете в тему или смотрите сами.
 	</description>
     <package_id>linya.hsktpsbooster</package_id>
-    <last_commit_time>2026-12-28T19:22:48+00:00</last_commit_time>
+    <last_commit_time>2026-12-28T20:47:59+00:00</last_commit_time>
     <supported_versions>
       <version>1.6</version>
       <version>1.7</version>
